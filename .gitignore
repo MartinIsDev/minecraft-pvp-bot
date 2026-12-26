@@ -1,0 +1,9 @@
+node_modules/
+config.local.js
+settings*.json
+*.log
+*.bak
+*.before-guards
+ringtone/
+start-superflat-bots.bat
+.env*
